@@ -1,6 +1,7 @@
 ---
 repost: true
-tags: [nat reviews, alien, rushmore]
+tags: [nat reviews, alien, letterboxd]
+updated: 2026-12-20T09:51:25Z
 ---
 
 {% letterboxd "https://letterboxd.com/nex3/film/alien/",
