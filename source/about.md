@@ -27,7 +27,7 @@ With this site, I'm trying to accomplish three broad goals:
    somewhere to put my longer posts, and I would like it to be somewhere that's
    not intrinsically beholden to VC money or likely to vanish if a single admin
    burns out. Ideally, I would also like a place to cross-post the best posts I
-   make on other sites, such as [Letterboxd] and [Backloggd].
+   make on other sites, such as [MovieBuff] and [Backloggd].
 
 2. **Provide a (curated) feed for posts I like.** Something I think no social
    media has gotten right since Google Reader is the ability to curate posts,
@@ -40,5 +40,5 @@ With this site, I'm trying to accomplish three broad goals:
    they see a post. I can't reproduce that on my own, but I hope at least to be
    able to make it possible to converse if people want to.
 
-[Letterboxd]: https://letterboxd.com/nex3
+[MovieBuff]: https://reviews.posting.haus/users/nex3
 [Backloggd]: https://www.backloggd.com/u/nex3/
